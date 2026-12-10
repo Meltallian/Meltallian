@@ -34,6 +34,19 @@ An active side project built with a friend *(adjust: e.g., owning the Python/Fas
 
 ---
 
+### Live utility: [vaud-rental-radar](https://github.com/Meltallian/vaud-rental-radar)
+
+A zero-cost, deterministic Swiss rental apartment aggregator and Telegram/Email alert service running 24/7 on Ubuntu/systemd for the Lausanne/Renens market.
+
+- **Modular multi-tier ingestion:** Fault-isolated async Tier 1 adapters (**Flatfox** JSON API, **immobilier.ch**, **Cogestim**, **Régie Braun**) paired with zero-cost IMAP/TLS Tier 2 alert-email parsing (**Homegate**, **ImmoScout24**, **Comparis**, including SendGrid click-tracked links).
+- **Deterministic domain core:** Strict FR/EN rent (*charges comprises* vs net) and lease-type classification (*standard* / *reprise de bail* vs *colocation* / *sous-location* / *temporary*), geo-radius filtering, and cross-source **SQLite (WAL)** deduplication.
+- **Interactive Telegram & SMTP workflow:** Instant photo alerts with 1-click French visit-request drafts, confirmed SMTP/TLS email apply with double-send guard, daily digests, and fail-closed chat authorization.
+- **Hardened & offline-tested:** Parameterized SQLite, HTML/URL sanitization, header-injection checks, and 41 offline unit tests with `pytest` + `respx`.
+
+`Python` `httpx` `Pydantic` `BeautifulSoup4` `SQLite (WAL)` `Telegram Bot API` `IMAP / SMTP TLS` `pytest` `respx` `systemd`
+
+---
+
 ### Other work
 
 - **Order-management web app (Freelance, private):** Production **Django / Python** platform for a small business. Migrated 1,500+ legacy Excel records to a normalized **SQLite** database and automated courier-ready PDF generation. Deployed via **Docker** on a private Linux server (Synology); actively maintained.
