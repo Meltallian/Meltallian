@@ -57,6 +57,7 @@ A self-hosted **FastAPI** web studio and API deployed on Ubuntu/systemd behind *
 - **Fail-closed auth & offline tests:** Verifies Cloudflare Access RS256 JWTs (`PyJWT`) and timing-safe Bearer tokens, backed by 15 offline unit/API tests (`pytest` + `respx`).
 
 `Python` `FastAPI` `Pydantic` `httpx` `python-docx` `LibreOffice` `PyJWT` `Cloudflare Access` `pytest` `systemd`
+
 ---
 
 ### Other work
