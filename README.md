@@ -47,6 +47,18 @@ A zero-cost, deterministic Swiss rental apartment aggregator and Telegram/Email 
 
 ---
 
+### Live utility: [cover-letter-studio](https://github.com/Meltallian/cover-letter-studio)
+
+A self-hosted **FastAPI** web studio and API deployed on Ubuntu/systemd behind **Cloudflare Tunnel + Cloudflare Access** that turns a job posting URL or pasted description into grounded FR/EN cover letters in identical `.docx` & `.pdf` formats.
+
+- **SSRF-safe ingestion & company research:** Validates `http`/`https` schemes and DNS/IPs on every redirect hop, parses `JobPosting` JSON-LD, and enriches drafts with employer context from Wikipedia, Wikidata/official websites, and web snippets.
+- **Locked-down LLM & anti-hallucination guardrails:** Invokes headless Claude CLI (`--tools "" --restricted --json-schema`) inside an isolated temp directory against a private YAML knowledge bank, enforcing Swiss *"You, Me, Us"* structure, selective tool precision, and forbidden-claim checks.
+- **Identical DOCX + PDF & CV matching:** Generates A4 Swiss business letters with `python-docx`, converts to PDF via isolated headless **LibreOffice**, and recommends the closest static CV variant.
+- **Fail-closed auth & offline tests:** Verifies Cloudflare Access RS256 JWTs (`PyJWT`) and timing-safe Bearer tokens, backed by 15 offline unit/API tests (`pytest` + `respx`).
+
+`Python` `FastAPI` `Pydantic` `httpx` `python-docx` `LibreOffice` `PyJWT` `Cloudflare Access` `pytest` `systemd`
+---
+
 ### Other work
 
 - **Order-management web app (Freelance, private):** Production **Django / Python** platform for a small business. Migrated 1,500+ legacy Excel records to a normalized **SQLite** database and automated courier-ready PDF generation. Deployed via **Docker** on a private Linux server (Synology); actively maintained.
