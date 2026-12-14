@@ -41,9 +41,22 @@ A zero-cost, deterministic Swiss rental apartment aggregator and Telegram/Email 
 - **Modular multi-tier ingestion:** Fault-isolated async Tier 1 adapters (**Flatfox** JSON API, **immobilier.ch**, **Cogestim**, **Régie Braun**) paired with zero-cost IMAP/TLS Tier 2 alert-email parsing (**Homegate**, **ImmoScout24**, **Comparis**, including SendGrid click-tracked links).
 - **Deterministic domain core:** Strict FR/EN rent (*charges comprises* vs net) and lease-type classification (*standard* / *reprise de bail* vs *colocation* / *sous-location* / *temporary*), geo-radius filtering, and cross-source **SQLite (WAL)** deduplication.
 - **Interactive Telegram & SMTP workflow:** Instant photo alerts with 1-click French visit-request drafts, confirmed SMTP/TLS email apply with double-send guard, daily digests, and fail-closed chat authorization.
-- **Hardened & offline-tested:** Parameterized SQLite, HTML/URL sanitization, header-injection checks, and 41 offline unit tests with `pytest` + `respx`.
+- **Hardened & offline-tested:** Parameterized SQLite, HTML/URL sanitization, header-injection checks, and 45 offline unit tests with `pytest` + `respx`.
 
 `Python` `httpx` `Pydantic` `BeautifulSoup4` `SQLite (WAL)` `Telegram Bot API` `IMAP / SMTP TLS` `pytest` `respx` `systemd`
+
+---
+
+### Live utility: [job_radar](https://github.com/Meltallian/job_radar)
+
+A daily Vaud/Geneva software engineering job aggregator, commute filter, and application-tailoring pipeline running on Ubuntu/systemd.
+
+- **Multi-source Romandie ingestion:** Fault-isolated async Tier 1 adapters (**Jobup**, **Job-Room**, **SwissDevJobs**, **CERN**, **Proton**, **EPFL**, **myScience**) paired with IMAP/TLS Tier 2 alert-email ingestion (**LinkedIn**, **Indeed**, **Jobup**) and cross-source **SQLite (WAL)** deduplication.
+- **Deterministic filtering, scoring & SBB commute check:** Scores roles across Research SWE, Python/DevOps, and Java Backend tracks (0–3 yrs target, senior/dealbreaker exclusions) and verifies public-transit commute times (≤ 60 min from Renens VD) via the **SBB Open Data API** (`transport.opendata.ch`) with SQLite caching.
+- **Guardrailed Gemini tailoring & ORP export:** Generates editable `.docx` cover letters and lossless **Reactive Resume** `.json` patches for top matches against a private fact bank (no hallucinated skills, dates, or employers), emails a daily 08:00 digest with attachments, and exports monthly Swiss **ORP** proof CSVs.
+- **Hardened & offline-tested:** Header-only API auth (`x-goog-api-key`), parameterized SQLite, HTML/URL/email sanitization, and 17 offline unit tests with `pytest` + `respx`.
+
+`Python` `httpx` `Pydantic` `BeautifulSoup4` `SQLite (WAL)` `Gemini API` `python-docx` `SBB Open Data API` `IMAP / SMTP TLS` `pytest` `respx` `systemd`
 
 ---
 
