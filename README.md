@@ -5,7 +5,7 @@ I build Python and Java backend services, scientific data pipelines, and contain
 
 Background: MSc in Biology (University of Lausanne) and software engineering at **42 Lausanne** (C/C++, Unix systems). Professionally: enterprise Java at **Groupe Mutuel**, then Python backend & Linux DevOps at the **University of Lausanne**.
 
-[LinkedIn](https://linkedin.com/in/YOUR_HANDLE) · [Email](mailto:jeremie.bidaux@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/j%C3%A9r%C3%A9mie-bidaux/) · [Email](mailto:jeremie.bidaux@gmail.com)
 
 ---
 
@@ -23,7 +23,7 @@ A production FastAPI service I architected and deployed for the University of La
 
 ### Currently building: [unplug](https://github.com/Meltallian/unplug)
 
-An active side project built with a friend *(adjust: e.g., owning the Python/FastAPI backend, async pipeline, and deployment)*: paste a YouTube link and get a playable guitar chord sheet.
+An early-stage side project built with a friend: paste a YouTube link and get a playable guitar chord sheet.
 
 - **Chord recognition:** Transformer model (BTC) decoded onto song bars.
 - **Rhythm & structure:** Tempo, time signature, and bar tracking, including mid-song meter changes (6/8 ↔ 4/4).
